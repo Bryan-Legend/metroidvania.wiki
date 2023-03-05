@@ -38,4 +38,4 @@ Yarn supports localization and voice overs, both of which we would like to use e
 
 ### NPC Variables
 
-Place an NPC in the game world using the object layer, then set the NPC name to a yarn node. You can add custom properties “Equipment.Items”, “NPC.HideVariable”, “NPC.ShowVariable” to control the look, equipment and when an NPC is visible based off of a Yarn variable. NPC objects get their scale set to the Tiled object size.
+Place an NPC in the game world using the object layer, then set the NPC name to a yarn node. You can add custom properties “Equipment.Items”, “NPC.HideVariable”, “NPC.ShowVariable” to control the look, equipment and when an NPC is visible based off of a Yarn variable.
