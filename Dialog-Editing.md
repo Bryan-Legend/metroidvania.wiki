@@ -2,7 +2,9 @@ We are using Yarn Spinner for cinematics. See https://docs.yarnspinner.dev/
 
 ## File Location
 
-.yarn files are stored in the /Assets/Dialogs folder. Each new .yarn file needs to be added to the Yarn Project in unity and have Apply clicked. When that button is clicked is when the yarn files are parsed and if there are parse errors they will show on the unity Console tab. Check the Unity Console tab for errors. (This sucks and hopefully I will replace it with loading the .yarn files off disk directly at runtime.)
+.yarn files are stored in the /Assets/Dialogs folder. Each new .yarn file needs to be added to the Yarn Project in unity and have Apply clicked. When that button is clicked is when the yarn files are parsed and if there are parse errors they will show on the unity Console tab. Check the Unity Console tab for errors.
+
+We may replace this pre-processed system with loading the .yarn files directly at runtime.
 
 Yarn nodes must be unique across the entire game.
 
