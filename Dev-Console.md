@@ -14,7 +14,9 @@ Press the ` or ~ key when the game is running to open the developer console.
 - Logging to disk (Disabled for perf)
 - Navigating game objects in a JS console fashion (WIP)
 
-Type **help** to list available commands.
+## Console Commands
+
+Run **Help** to list available commands.
 
 Each command is a static C# method with a ConsoleCommand attribute attached. Optional parameters are supported. If the first argument is of type GameObject then a string game object name can be used as the parameter value (this is often used for NPCs).
 
