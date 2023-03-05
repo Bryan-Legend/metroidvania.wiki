@@ -30,12 +30,12 @@ Any unrecognized << >> tag in a yarn dialog script will be passed and run as a d
 
 Yarn supports localization and voice overs, both of which we would like to use eventually.
 
-### Available Yarn Functions
+### Available Functions
 - Has(ItemId) - check player inventory.
 - SoulCount() - checks player soul counts.
 - WaitForMenu() - Blocks the yarn runner until all menus are closed. You need to run this after showing a shop menu, etc.
 - PromptForNumber() - Shows a number dialog and stores the result in a Yarn Variable.
 
-## Yarn Variables
+### NPC Variables
 
 Place an NPC in the game world using the object layer, then set the NPC name to a yarn node. You can add custom properties “Equipment.Items”, “NPC.HideVariable”, “NPC.ShowVariable” to control the look, equipment and when an NPC is visible based off of a Yarn variable. NPC objects get their scale set to the Tiled object size.
