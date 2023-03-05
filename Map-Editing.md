@@ -30,6 +30,8 @@ Rooms control the camera confiner. The camera will never show anything outside o
 
 Object layer linking is supported, so we can set where teleporters go or what doors are affected by switches, etc. from within the Tiled map editor.
 
+NPC and Enemy objects get their scale set to the Tiled object size.
+
 ## Tilesets
 
 The snapshotall console command will generate a Maps/Tiles/Database.tsx tileset file that will contain all of the game object types in the Database. Tiled will not reload the tileset file automatically so you may need to restart Tiled after the Database.tsx is updated. A tile can have custom properties set, such as an enemy with extra health or an NPC that says something specific.
