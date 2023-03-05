@@ -32,7 +32,7 @@ Each command is a static C# method with a ConsoleCommand attribute attached. Opt
 
 Type **vars** to list all console variables.
 
-Console variables can either be static variables or registered singleton variables. Console variables can be viewed and set at runtime via the console.
+Console variables can either be static variables or registered singleton variables. Console variables can be viewed and set at runtime via the console. If a console variable is not static it needs to be registered using the ConsoleVariable.Scan method.
 
         [ConsoleVariable]
         public static bool Logging = false;
