@@ -1,3 +1,8 @@
 Welcome to the metroidvania wiki!
 
-This is a test
+The metroidvania game engine can be customized in various ways.
+
+[Maps]
+[ItemTypes]
+[Dialog]
+[Console]
