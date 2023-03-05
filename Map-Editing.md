@@ -32,6 +32,10 @@ Object layer linking is supported, so we can set where teleporters go or what do
 
 NPC and Enemy objects get their scale set to the Tiled object size.
 
+An object can have custom properties set, such as an enemy with extra health (Health.MaxHealth) or an NPC with custom equipment (Equipment.Items).
+
 ## Tilesets
 
-The snapshotall console command will generate a Maps/Tiles/Database.tsx tileset file that will contain all of the game object types in the Database. Tiled will not reload the tileset file automatically so you may need to restart Tiled after the Database.tsx is updated. A tile can have custom properties set, such as an enemy with extra health or an NPC that says something specific.
+The SnapshotAll console command will generate a Maps/Tiles/Database.tsx tileset file that will contain all of the prefabs in the Database.
+
+Tiled will not reload the tileset file automatically so you may need to restart Tiled after the Database.tsx is updated.
