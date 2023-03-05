@@ -1,5 +1,3 @@
-# Dev Console
-
 Press the ` or ~ key when the game is running to open the developer console.
 
 ## Dev Console Features
