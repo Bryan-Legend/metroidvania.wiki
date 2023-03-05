@@ -12,9 +12,9 @@ Any unrecognized << >> tag in yarn will be passed and run as a console command.
 
 ```
 <<Souls 300>> // gives 300 souls
-<<Remove BarnabusKey 1>> // removes an item to the player
+<<Remove BarnabusKey 1>> // removes an item from the player
 <<Shop Melee1,Ranged1>> // shows a shop menu
-<<Give Health 10>> // gives ten items
+<<Give Health 10>> // gives ten items to the player
 ```
 ## Triggering Yarn Nodes
 
