@@ -1,0 +1,32 @@
+We are using Yarn Spinner for cinematics. See https://docs.yarnspinner.dev/
+
+## File Location
+
+.yarn files are stored in the /Assets/Dialogs folder. Each new .yarn file needs to be added to the Yarn Project in unity and have Apply clicked. When that button is clicked is when the yarn files are parsed and if there are parse errors they will show on the unity Console tab. Check the Unity Console tab for errors. (This sucks and hopefully I will replace it with loading the .yarn files off disk directly at runtime.)
+
+## Dev Console Integration
+
+There are the console commands DialogStart and Data available to interact with the Yarn system.
+
+Any unrecognized << >> tag in yarn will be passed and run as a console command.
+
+```
+<<Souls 300>> // gives 300 souls
+<<Remove BarnabusKey 1>> // removes an item to the player
+<<Shop Melee1,Ranged1>> // shows a shop menu
+<<Give Health 10>> // gives ten items
+```
+## Triggering Yarn Nodes
+
+DialogStart console command.
+Create an NPC with the same name as a yarn node. (Yarn nodes must be unique across the entire game)
+
+## Yarn Features
+
+There are Has(ItemId) and SoulCount() yarn functions to check player inventory and souls.
+
+Yarn supports localization and voice overs.
+
+## Yarn Variables
+
+Place an NPC in the game world using the object layer, then set the NPC name to a yarn node. You can add custom properties “Equipment.Items”, “NPC.HideVariable”, “NPC.ShowVariable” to control the look, equipment and when an NPC is visible based off of a Yarn variable. NPC objects get their scale set to the Tiled object size.
