@@ -18,8 +18,8 @@ Any unrecognized << >> tag in yarn will be passed and run as a console command.
 ```
 ## Triggering Yarn Nodes
 
-DialogStart console command.
-Create an NPC with the same name as a yarn node. (Yarn nodes must be unique across the entire game)
+- DialogStart console command.
+- Create an NPC with the same name as a yarn node. (Yarn nodes must be unique across the entire game)
 
 ## Yarn Features
 
