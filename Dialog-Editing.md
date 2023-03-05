@@ -6,9 +6,9 @@ We are using Yarn Spinner for cinematics. See https://docs.yarnspinner.dev/
 
 ## Dev Console Integration
 
-There are the console commands DialogStart and Data available to interact with the Yarn system.
+There are the console commands DialogStart and DialogData available to interact with the Yarn system.
 
-Any unrecognized << >> tag in yarn will be passed and run as a console command.
+Any unrecognized << >> tag in a yarn dialog script will be passed and run as a dev console command.
 
 ```
 <<Souls 300>> // gives 300 souls
@@ -23,9 +23,13 @@ Any unrecognized << >> tag in yarn will be passed and run as a console command.
 
 ## Yarn Features
 
-There are Has(ItemId) and SoulCount() yarn functions to check player inventory and souls.
+Yarn supports localization and voice overs, both of which we would like to use eventually.
 
-Yarn supports localization and voice overs.
+### Available Yarn Functions
+- Has(ItemId) check player inventory.
+- SoulCount() checks player soul counts.
+- WaitForMenu() Blocks the yarn runner until all menus are closed. You need to run this after showing a shop menu, etc.
+- PromptForNumber() Shows a number dialog and stores the result in a Yarn Variable.
 
 ## Yarn Variables
 
