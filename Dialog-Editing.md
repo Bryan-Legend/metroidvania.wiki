@@ -20,7 +20,7 @@ Any unrecognized << >> tag in a yarn dialog script will be passed and run as a d
 ```
 ## Triggering Yarn Nodes
 
-- Use the DialogStart console command.
+- Use the DialogStart console command. This is great for testing.
 - Create an NPC with the same name as a yarn node, via a Tiled object layer.
 - Place a Trigger prefab with the same name as the yarn node, via a Tiled object layer.
 
