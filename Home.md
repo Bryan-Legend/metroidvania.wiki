@@ -1,6 +1,6 @@
 Welcome to the metroidvania wiki!
 
-The metroidvania game engine can be customized in various ways.
+The metroidvania project is a data driven game.
 
 # Content Editing 
 
