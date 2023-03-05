@@ -26,6 +26,8 @@ Each command is a static C# method with a ConsoleCommand attribute attached. Opt
         }
 
 
+## Console Variables
+
 Type **vars** to list all console variables.
 
 Console variables can either be static variables or registered singleton variables. Console variables can be viewed and set at runtime via the console.
