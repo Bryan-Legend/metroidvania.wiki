@@ -47,7 +47,7 @@ Console variables can either be static variables or registered singleton variabl
 
 ## Bindings
 
-Bindings can be used to add a hotkey to any console command. Run **bindlist** to list key bindings bindings.
+Bindings can be used to add a hotkey to any console command. Run **BindList** to list key bindings bindings.
 
 Use **bind** and **unbind** commands to control them. Bindings are saved in binding.cfg in the main game directory.
 
