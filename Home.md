@@ -6,5 +6,5 @@ The metroidvania game engine can be customized in various ways.
 
 - [[Map-Editing]] - Using [Tiled](https://www.mapeditor.org/)
 - [[Item-Type-Editing]] - Used to create all items, abilities, and enemies. Defined via JSON files.
-- [[Dialog-Editing]] - Uses https://yarnspinner.dev/ to create dialog and quests.
+- [[Dialog-Editing]] - Uses https://yarnspinner.dev/ to create dialog, quests and cinematics.
 - [[Dev-Console]] - Controls the game at runtime and integrates with the dialog and item type systems as well as Unity's console system.
