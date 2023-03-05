@@ -46,4 +46,4 @@ Items.json Example
 
 You can use **Give**, **Remove**, **Equip** and **GiveAll** console commands to control the players inventory.
 
-NPCs and enemies have an EquipmentSet behavior that is given a set of equipped item types.
+NPCs and enemies have an Equipment behavior that is given a set of equipped item types.
